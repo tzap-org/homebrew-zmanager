@@ -1,27 +1,27 @@
 class Zmanager < Formula
   desc "Universal file archiver for fast compression and safe extraction (offline signer)"
   homepage "https://github.com/tzap-org/zmanager"
-  version "2.3.0"
+  version "2.4.0"
   license all_of: ["Apache-2.0", :cannot_represent]
 
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-aarch64-apple-darwin.tar.gz"
-      sha256 "bb08de2961c6e42319f17acf2a27c43c523f188f347f7d5b3593a291504069ba"
+      url "https://github.com/tzap-org/zmanager/releases/download/v2.4.0/zm-aarch64-apple-darwin.tar.gz"
+      sha256 "76c2fb34014684d0f53b0a73dfd944ebeb5c3984fd80b3b54b44ab963d49e5ad"
     else
-      url "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-x86_64-apple-darwin.tar.gz"
-      sha256 "f4662f44bcaee3108c41952dcb9157858a9a6520a46d0989d92aba472dccf0bf"
+      url "https://github.com/tzap-org/zmanager/releases/download/v2.4.0/zm-x86_64-apple-darwin.tar.gz"
+      sha256 "6abae8d773bf2138d0848cb84eb00f39f273bc7c2ed2428b0a7687d5c308a4a2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3a3bd2c41026a5ef39be99cf046f72bf5a54b4c78b6a849777287361b0d13bbc"
+      url "https://github.com/tzap-org/zmanager/releases/download/v2.4.0/zm-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "fcd7627341bf0775a94d7a010799c200d1996265455e00fbf473c2242cdb6a2b"
     else
-      url "https://github.com/tzap-org/zmanager/releases/download/v2.3.0/zm-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e56295894b0aa16c142c00e975b643d059b67a8e899ed0b0e8f3ef39c5d1aa7b"
+      url "https://github.com/tzap-org/zmanager/releases/download/v2.4.0/zm-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9a52bdcd7bd581b0509461b7a1d5bfa525b9d44a4f721186b27221369be374c5"
     end
   end
 
