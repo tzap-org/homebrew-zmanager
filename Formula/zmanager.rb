@@ -1,9 +1,7 @@
 class Zmanager < Formula
-  desc "Universal file archiver for fast compression and safe extraction (offline signer)"
+  desc "Universal file archiver for safe extraction and offline signing"
   homepage "https://github.com/tzap-org/zmanager"
-  version "2.4.0"
   license all_of: ["Apache-2.0", :cannot_represent]
-
 
   on_macos do
     if Hardware::CPU.arm?
